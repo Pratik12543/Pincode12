@@ -1,0 +1,6 @@
+{
+  "name": "PinCodeHub",
+  "description": "An elegant, responsive India PIN Code Finder website allowing you to search by PIN code or place name.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
